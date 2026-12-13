@@ -1,0 +1,18 @@
+# ============================================================
+# Bosque Ámbar — archivos que NO se versionan
+# ============================================================
+
+# Documentación interna y herramientas (contienen rutas del servidor)
+proyecto.txt
+run.php
+error.txt
+*.log
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
